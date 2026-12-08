@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-elf-symbol-management — ELF symbol table parser.
 //!
 //! Parses .dynsym/.symtab sections: symbol names, addresses, sizes,
