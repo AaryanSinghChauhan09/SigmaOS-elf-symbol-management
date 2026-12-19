@@ -1,6 +1,6 @@
 ---
 name: sigmaos-elf-symbol-management-maintenance
-description: Maintain SigmaOS-elf-symbol-management (system): ELF Symbol Management
+description: "Maintain SigmaOS-elf-symbol-management (system): ELF Symbol Management"
 ---
 
 # SigmaOS-elf-symbol-management Maintenance & Parity Skill
