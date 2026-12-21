@@ -7,7 +7,7 @@ description = "ELF Symbol Management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-elf-symbol-management"]
 depends_on = []
 
 [maturity]
