@@ -4,7 +4,7 @@ ELF Symbol Management
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-elf-symbol-management`
 - **Maturity:** Implemented
 - **Language:** rust
 
