@@ -3,7 +3,7 @@ name = "SigmaOS-elf-symbol-management"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "ELF Symbol Management"
+description = "ELF symbol table parser."
 
 [lib]
 name = "elf_symbol_management"
