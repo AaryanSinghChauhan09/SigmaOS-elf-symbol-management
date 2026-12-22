@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** ELF Symbol Management
+- **Description:** ELF symbol table parser.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-elf-symbol-management` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

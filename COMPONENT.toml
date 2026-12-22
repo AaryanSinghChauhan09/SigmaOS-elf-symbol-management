@@ -3,7 +3,7 @@ name = "SigmaOS-elf-symbol-management"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "ELF Symbol Management"
+description = "ELF symbol table parser."
 upstream = []
 
 [contract]

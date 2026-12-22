@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-elf-symbol-management
-- **Description:** ELF Symbol Management
+- **Description:** ELF symbol table parser.
 - **Implementation:** Rust — 3 source file(s), ~443 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

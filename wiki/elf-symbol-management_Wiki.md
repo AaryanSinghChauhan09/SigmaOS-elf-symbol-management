@@ -1,6 +1,6 @@
 # SigmaOS-elf-symbol-management Component Wiki
 
-ELF Symbol Management
+ELF symbol table parser.
 
 ## Component contract
 

@@ -1,10 +1,10 @@
 # SigmaOS-elf-symbol-management
 
-ELF Symbol Management
+ELF symbol table parser.
 
 ## Overview
 
-`SigmaOS-elf-symbol-management` — ELF Symbol Management. It follows the fleet-wide
+`SigmaOS-elf-symbol-management` — ELF symbol table parser.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

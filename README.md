@@ -1,6 +1,6 @@
 # SigmaOS-elf-symbol-management
 
-- **Description:** ELF Symbol Management
+- **Description:** ELF symbol table parser.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~433 non-empty LOC
 - **Tests:** `tests/` present
